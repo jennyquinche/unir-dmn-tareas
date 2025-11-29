@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<definitions xmlns="https://www.omg.org/spec/DMN/20230324/MODEL/" xmlns:dmndi="https://www.omg.org/spec/DMN/20230324/DMNDI/" xmlns:dc="http://www.omg.org/spec/DMN/20180521/DC/" xmlns:di="http://www.omg.org/spec/DMN/20180521/DI/" xmlns:kie="https://kie.org/dmn/extensions/1.0" expressionLanguage="https://www.omg.org/spec/DMN/20230324/FEEL/" namespace="https://kie.org/dmn/_465A0F17-CD02-48B6-8EB7-F3059F51C498" id="_589D5722-42F7-4366-94AF-58007EF8547F" name="DMN_FD6CB95E-56F1-4AE0-9339-1AF2415ECC0C">
+  <decision name="Prioridad" id="_4EDE56A4-E122-49F3-B9A2-FB8A0ADA4824">
+    <variable name="Prioridad" id="_2E4EFA62-A37B-4B40-B4A0-B0128E84E803" typeRef="boolean" />
+    <informationRequirement id="_635A08B9-BD86-40C3-B34C-209B2627FCD9">
+      <requiredInput href="#_E28243FA-0A20-4733-B0BA-2D79C970A720" />
+    </informationRequirement>
+    <informationRequirement id="_CD907A73-7035-4207-B575-99F4511847C2">
+      <requiredInput href="#_EBE35576-866B-4557-8AD1-CB5DF8A08CBB" />
+    </informationRequirement>
+    <decisionTable id="_AFB41707-5DC5-452C-82E9-6A63D7F41FD0" typeRef="boolean" hitPolicy="UNIQUE" label="Prioridad">
+      <input id="_D315D6B6-E78A-4215-A968-5E5DD856AED7">
+        <inputExpression id="_CFA697DD-EFBE-4395-9EDA-CA5E66BA042A" typeRef="boolean">
+          <text>Cliente VIP</text>
+        </inputExpression>
+      </input>
+      <input id="_7A9445B8-8600-4D67-B9ED-CE72F0EAB4CE">
+        <inputExpression id="_8C839982-B2D2-4AB9-BDC2-BA44D3764FF2" typeRef="boolean">
+          <text>Proyecto nuevo</text>
+        </inputExpression>
+      </input>
+      <output id="_5E306598-486E-4B86-B3BB-2F199803B5C0" />
+      <annotation name="Annotations" />
+      <rule id="_12F78483-27F2-45DE-B7C1-4035EF70B218">
+        <inputEntry id="_E6D2F9C6-FDF3-46D0-AFBA-710C9D7AD939">
+          <text>true</text>
+        </inputEntry>
+        <inputEntry id="_2C2484E8-0B2D-4F33-B419-34FDCA5111A8">
+          <text>true</text>
+        </inputEntry>
+        <outputEntry id="_88F7731C-ECDA-4FF3-A093-EE480E179FA6">
+          <text>true</text>
+        </outputEntry>
+        <annotationEntry>
+          <text>// Your annotations here</text>
+        </annotationEntry>
+      </rule>
+      <rule id="_06B7F1AE-6188-45BA-B26B-043E0F845BC1">
+        <inputEntry id="_59510097-BC19-407A-B2CE-B7252DF1147C">
+          <text>true</text>
+        </inputEntry>
+        <inputEntry id="_3E642811-BC89-462E-A2F1-6A3F0E99A6C1">
+          <text>false</text>
+        </inputEntry>
+        <outputEntry id="_7F18D23E-5E33-45BA-AACC-A2FC09339A44">
+          <text>true</text>
+        </outputEntry>
+        <annotationEntry>
+          <text></text>
+        </annotationEntry>
+      </rule>
+      <rule id="_D56A85CB-FB03-4A37-B0BB-8D9D1F510EBF">
+        <inputEntry id="_167C90F8-2FB8-47CA-8290-FE2BFF779616">
+          <text>false</text>
+        </inputEntry>
+        <inputEntry id="_172AD977-3DD3-44E2-9E0F-798A448F184C">
+          <text>true</text>
+        </inputEntry>
+        <outputEntry id="_D5A66911-D46D-40E9-AD96-220A6892D758">
+          <text>true</text>
+        </outputEntry>
+        <annotationEntry>
+          <text></text>
+        </annotationEntry>
+      </rule>
+      <rule id="_25ED5104-E7C1-4F0B-88AA-04F54EFB8983">
+        <inputEntry id="_74A2C690-AA14-4E28-B94C-3D6C872AD6F5">
+          <text>false</text>
+        </inputEntry>
+        <inputEntry id="_08E9CFAC-C9AD-47FE-BE2F-FDBEB7A1FDB3">
+          <text>false</text>
+        </inputEntry>
+        <outputEntry id="_9760BDE3-473C-4EDD-806E-2DB8CD6F88D8">
+          <text>false</text>
+        </outputEntry>
+        <annotationEntry>
+          <text></text>
+        </annotationEntry>
+      </rule>
+    </decisionTable>
+  </decision>
+  <decision name="Complejidad" id="_F5014934-BA1A-447B-956E-03EE12A33E9C">
+    <variable name="Complejidad" id="_F66E4EA9-30CC-421C-9910-DA08F84A2820" typeRef="number" />
+    <informationRequirement id="_E57D5289-0077-4646-8EAA-15F2C9E03D02">
+      <requiredInput href="#_FA8E6310-5EC6-41A0-80FC-8682E3AD2C94" />
+    </informationRequirement>
+    <informationRequirement id="_4E71CA4A-1B17-4039-B6E0-5EF1EA6AB254">
+      <requiredInput href="#_872ADC2E-BD10-478F-9079-223B2FAF28DB" />
+    </informationRequirement>
+    <decisionTable id="_806E6C80-050C-4215-A9DE-F401F4320BAB" typeRef="number" hitPolicy="UNIQUE" label="Complejidad">
+      <input id="_44C815AE-9C7D-4484-B9D8-59EA13D04929">
+        <inputExpression id="_91E221E0-6E53-4592-B56F-985E79C88E1E" typeRef="string">
+          <text>Localización</text>
+        </inputExpression>
+      </input>
+      <input id="_D4AE1546-C217-4CCB-96A5-723404622379">
+        <inputExpression id="_5A9E337A-FC31-467B-BCC8-F8445544615B" typeRef="number">
+          <text>Longitud</text>
+        </inputExpression>
+      </input>
+      <output id="_620AB980-E8F4-4DD4-BA37-FC84A8FDC3BF" />
+      <annotation name="Annotations" />
+      <rule id="_F06A230F-1CD9-4DD9-8DAF-BF0AB6E65037">
+        <inputEntry id="_0DFF1336-4BAA-4F07-BF5E-DFA6C37EADBE">
+          <text>-</text>
+        </inputEntry>
+        <inputEntry id="_41AC0467-E709-4205-B559-6BAE1DED03CF">
+          <text>&quot;Local&quot;</text>
+        </inputEntry>
+        <outputEntry id="_05991F33-1AFC-405E-BCA5-1650238357DD">
+          <text>Longitud</text>
+        </outputEntry>
+        <annotationEntry>
+          <text>// Your annotations here</text>
+        </annotationEntry>
+      </rule>
+      <rule id="_7F61C26C-2727-4EC5-AAA9-519E681BAA3F">
+        <inputEntry id="_9CB17724-4291-4A47-9F6F-E23E016F39E4">
+          <text>-</text>
+        </inputEntry>
+        <inputEntry id="_4CF7F91B-CC47-42B3-909F-3AD7CAB3D81B">
+          <text>&quot;Internacional&quot;</text>
+        </inputEntry>
+        <outputEntry id="_4659E1CE-6638-4686-8A0B-F2FAA9447339">
+          <text>Longitud + 150</text>
+        </outputEntry>
+        <annotationEntry>
+          <text></text>
+        </annotationEntry>
+      </rule>
+    </decisionTable>
+  </decision>
+  <decision name="Asignar programador" id="_59C0301D-FA43-4BA2-B405-F661E0857910">
+    <variable name="Asignar programador" id="_447CA32C-0093-45D9-AF0E-FE7925075025" typeRef="string" />
+    <informationRequirement id="_45BAD121-50BD-4308-BB06-62618390A7B6">
+      <requiredInput href="#_D2507BBF-5E16-4C33-974C-297A25C2F1C4" />
+    </informationRequirement>
+    <informationRequirement id="_0BF3FCB9-A4C0-4B3A-8268-F51C24A4DC7F">
+      <requiredDecision href="#_4EDE56A4-E122-49F3-B9A2-FB8A0ADA4824" />
+    </informationRequirement>
+    <informationRequirement id="_7509B0E5-48CB-45D7-9902-F8A1A83D8360">
+      <requiredDecision href="#_F5014934-BA1A-447B-956E-03EE12A33E9C" />
+    </informationRequirement>
+    <decisionTable id="_5DE491F3-BC98-42DA-A139-2F445596A44A" typeRef="string" hitPolicy="FIRST" label="Asignar programador">
+      <input id="_1AAF3302-B83B-4E66-A5C6-E2EADF98C9AF">
+        <inputExpression id="_0D244BD5-5CED-47E2-A2E7-4954314E858B" typeRef="string">
+          <text>Lenguaje de programación</text>
+        </inputExpression>
+      </input>
+      <input id="_8CF33017-0424-409A-BDBA-20CD0C2DAB18">
+        <inputExpression id="_AFA3B004-6C99-4F8B-8267-7817534AF8B7" typeRef="boolean">
+          <text>Prioridad</text>
+        </inputExpression>
+      </input>
+      <input id="_5D0B858A-C985-42A6-BB30-B6B29E7370DB">
+        <inputExpression id="_6C361F20-BCBF-4574-93FD-9EA8E18C3ED2" typeRef="number">
+          <text>Complejidad</text>
+        </inputExpression>
+      </input>
+      <output id="_36C84AD8-9C3E-4085-8984-FD3CBC9501C2" />
+      <annotation name="Annotations" />
+      <rule id="_143D7C05-57D4-47EE-A572-20C482251998">
+        <inputEntry id="_06ECEF72-1DD3-4EC4-8461-2CDD124D2580">
+          <text>[150..500]</text>
+        </inputEntry>
+        <inputEntry id="_8080E219-1722-4B8B-B155-A3342B1CAB87">
+          <text>true</text>
+        </inputEntry>
+        <inputEntry id="_5A17A81D-78F0-4F99-A254-B14E720CB965">
+          <text>&quot;Java&quot;</text>
+        </inputEntry>
+        <outputEntry id="_8006F4B2-692A-4FCF-B676-BE07094BAAEB">
+          <text>&quot;Alejandro Torres&quot;</text>
+        </outputEntry>
+        <annotationEntry>
+          <text>// Your annotations here</text>
+        </annotationEntry>
+      </rule>
+      <rule id="_5F5AE657-BAC0-45E3-B099-F898CE7930FB">
+        <inputEntry id="_EE49B65E-E743-4EC8-9AF6-148D77BB65E0">
+          <text>&lt; 300</text>
+        </inputEntry>
+        <inputEntry id="_AF5B000C-F698-4A5E-B959-4470D2F5B26A">
+          <text>true</text>
+        </inputEntry>
+        <inputEntry id="_7F186F2F-B13A-49F2-8751-0690398F6C40">
+          <text>&quot;Java&quot;</text>
+        </inputEntry>
+        <outputEntry id="_171AA6DB-ABEA-4251-99B9-8BB324F3AE17">
+          <text>&quot;Esteban Díaz&quot;</text>
+        </outputEntry>
+        <annotationEntry>
+          <text></text>
+        </annotationEntry>
+      </rule>
+      <rule id="_F474F601-D4B9-4EBF-8186-0FE1822E22FE">
+        <inputEntry id="_AFB64CDF-0EDD-4AA8-8067-5460113823DA">
+          <text>[0..150]</text>
+        </inputEntry>
+        <inputEntry id="_6CF17358-7EF1-4A7C-BA87-2B173AA5B14D">
+          <text>true</text>
+        </inputEntry>
+        <inputEntry id="_13E95436-E18F-4E36-ABE6-0923A56F3A05">
+          <text>&quot;Python&quot;</text>
+        </inputEntry>
+        <outputEntry id="_A420BE98-7EF0-4CEF-8657-E4791C0C62EF">
+          <text>&quot;Carlos Gómez&quot;</text>
+        </outputEntry>
+        <annotationEntry>
+          <text></text>
+        </annotationEntry>
+      </rule>
+      <rule id="_79341834-178C-4A19-B58D-44C6EE516283">
+        <inputEntry id="_A6A4F652-2F62-4A44-AB8C-BC41215901AD">
+          <text>[0..100]</text>
+        </inputEntry>
+        <inputEntry id="_B845E46B-8B64-4477-A234-6D8058025092">
+          <text>false</text>
+        </inputEntry>
+        <inputEntry id="_E2EE0C41-34EF-4788-B715-C70FE7728DB2">
+          <text>&quot;C&quot; </text>
+        </inputEntry>
+        <outputEntry id="_AAC0F211-9290-4D3B-AC81-37B2BD79A9EE">
+          <text>&quot;Lucía Martínez&quot;</text>
+        </outputEntry>
+        <annotationEntry>
+          <text></text>
+        </annotationEntry>
+      </rule>
+      <rule id="_DCDC3D2C-FD4C-4217-B10D-055AE84CB959">
+        <inputEntry id="_CF707C3F-98D0-46D9-A120-EA9EF17B71CE">
+          <text>&lt; 225</text>
+        </inputEntry>
+        <inputEntry id="_BA625FE5-9090-4F06-8510-67521501810C">
+          <text>false</text>
+        </inputEntry>
+        <inputEntry id="_19727A0A-8FD4-49E2-844D-1492BB4A395F">
+          <text>&quot;JavaScript&quot; </text>
+        </inputEntry>
+        <outputEntry id="_D848AD39-73DD-4C53-8B91-B13F1348A20D">
+          <text>&quot;Paula Fernández&quot;</text>
+        </outputEntry>
+        <annotationEntry>
+          <text></text>
+        </annotationEntry>
+      </rule>
+      <rule id="_F59E97A2-52D7-4556-A7E1-94A5D5949DD5">
+        <inputEntry id="_524A91D0-A550-466F-9D0D-8CB2EF9DE65D">
+          <text>-</text>
+        </inputEntry>
+        <inputEntry id="_1AE47F62-3393-4C2D-9F5D-23B887D8473E">
+          <text>-</text>
+        </inputEntry>
+        <inputEntry id="_0FBEFAD1-DB54-477A-9C56-E7073CFDF984">
+          <text>-</text>
+        </inputEntry>
+        <outputEntry id="_AEA68637-4B0A-4C91-A4A8-6BE1BC3DF93B">
+          <text>&quot;Java&quot;;&quot;C&quot;;&quot;C++&quot;;&quot;Python&quot;</text>
+        </outputEntry>
+        <annotationEntry>
+          <text></text>
+        </annotationEntry>
+      </rule>
+    </decisionTable>
+  </decision>
+  <inputData name="Longitud" id="_872ADC2E-BD10-478F-9079-223B2FAF28DB">
+    <variable name="Longitud" id="_716FAE9C-2321-47A9-87AB-984AB415B7CE" typeRef="number" />
+  </inputData>
+  <inputData name="Localización" id="_FA8E6310-5EC6-41A0-80FC-8682E3AD2C94">
+    <variable name="Localización" id="_2150B2E2-CEE0-428F-B08B-5E68FF51DEE5" typeRef="string" />
+  </inputData>
+  <inputData name="Proyecto nuevo" id="_EBE35576-866B-4557-8AD1-CB5DF8A08CBB">
+    <variable name="Proyecto nuevo" id="_4B1FBFB4-83A6-48DC-BF5C-363EC992FD25" typeRef="boolean" />
+  </inputData>
+  <inputData name="Cliente VIP" id="_E28243FA-0A20-4733-B0BA-2D79C970A720">
+    <variable name="Cliente VIP" id="_A3FBCDC1-5EFF-4766-A50B-FC19F1992DAA" typeRef="boolean" />
+  </inputData>
+  <inputData name="Lenguaje de programación" id="_D2507BBF-5E16-4C33-974C-297A25C2F1C4">
+    <variable name="Lenguaje de programación" id="_372B2013-1AE2-45FF-99E0-413C92BFDDD9" typeRef="string" />
+  </inputData>
+  <dmndi:DMNDI>
+    <dmndi:DMNDiagram id="_0AA56405-1333-4282-8CF9-7260329455AC" name="Default DRD" useAlternativeInputDataShape="false">
+      <di:extension>
+        <kie:ComponentsWidthsExtension>
+          <kie:ComponentWidths dmnElementRef="_806E6C80-050C-4215-A9DE-F401F4320BAB">
+            <kie:width>60</kie:width>
+            <kie:width>118</kie:width>
+            <kie:width>181</kie:width>
+            <kie:width>227</kie:width>
+            <kie:width>240</kie:width>
+          </kie:ComponentWidths>
+          <kie:ComponentWidths dmnElementRef="_AFB41707-5DC5-452C-82E9-6A63D7F41FD0">
+            <kie:width>60</kie:width>
+            <kie:width>118</kie:width>
+            <kie:width>118</kie:width>
+            <kie:width>118</kie:width>
+            <kie:width>240</kie:width>
+          </kie:ComponentWidths>
+          <kie:ComponentWidths dmnElementRef="_5DE491F3-BC98-42DA-A139-2F445596A44A">
+            <kie:width>60</kie:width>
+            <kie:width>166</kie:width>
+            <kie:width>118</kie:width>
+            <kie:width>148</kie:width>
+            <kie:width>227</kie:width>
+            <kie:width>240</kie:width>
+          </kie:ComponentWidths>
+        </kie:ComponentsWidthsExtension>
+      </di:extension>
+      <dmndi:DMNShape id="_DCA44408-94F3-408F-8372-72215DF24EE3" dmnElementRef="_872ADC2E-BD10-478F-9079-223B2FAF28DB" isCollapsed="false" isListedInputData="false">
+        <dc:Bounds x="992" y="472" width="160" height="80" />
+      </dmndi:DMNShape>
+      <dmndi:DMNShape id="_F394B2F1-06CB-483A-9E3B-5AE5009BF5F9" dmnElementRef="_FA8E6310-5EC6-41A0-80FC-8682E3AD2C94" isCollapsed="false" isListedInputData="false">
+        <dc:Bounds x="772" y="472" width="160" height="80" />
+      </dmndi:DMNShape>
+      <dmndi:DMNShape id="_C3B9B775-5182-4BA1-A028-1456647DF9A6" dmnElementRef="_EBE35576-866B-4557-8AD1-CB5DF8A08CBB" isCollapsed="false" isListedInputData="false">
+        <dc:Bounds x="332" y="472" width="160" height="80" />
+      </dmndi:DMNShape>
+      <dmndi:DMNShape id="_FCD6861F-C2FE-4001-817D-D8201BD4928F" dmnElementRef="_E28243FA-0A20-4733-B0BA-2D79C970A720" isCollapsed="false" isListedInputData="false">
+        <dc:Bounds x="552" y="472" width="160" height="80" />
+      </dmndi:DMNShape>
+      <dmndi:DMNShape id="_47777B02-BDC1-48C5-BD31-59B94B624DCB" dmnElementRef="_4EDE56A4-E122-49F3-B9A2-FB8A0ADA4824" isCollapsed="false" isListedInputData="false">
+        <dc:Bounds x="332" y="292" width="160" height="80" />
+      </dmndi:DMNShape>
+      <dmndi:DMNShape id="_84763C5B-188A-42D7-9CF8-73E37FB71780" dmnElementRef="_F5014934-BA1A-447B-956E-03EE12A33E9C" isCollapsed="false" isListedInputData="false">
+        <dc:Bounds x="772" y="292" width="160" height="80" />
+      </dmndi:DMNShape>
+      <dmndi:DMNShape id="_552C8454-1B21-4437-8BAC-761FE45870E2" dmnElementRef="_D2507BBF-5E16-4C33-974C-297A25C2F1C4" isCollapsed="false" isListedInputData="false">
+        <dc:Bounds x="112" y="472" width="160" height="80" />
+      </dmndi:DMNShape>
+      <dmndi:DMNShape id="_C98575A6-63EC-4569-A5A7-E446961895D7" dmnElementRef="_59C0301D-FA43-4BA2-B405-F661E0857910" isCollapsed="false" isListedInputData="false">
+        <dc:Bounds x="332" y="112" width="160" height="80" />
+      </dmndi:DMNShape>
+      <dmndi:DMNEdge id="_EEB8F57E-1980-45D6-912F-385BAC2DC4E6" dmnElementRef="_635A08B9-BD86-40C3-B34C-209B2627FCD9" sourceElement="_FCD6861F-C2FE-4001-817D-D8201BD4928F" targetElement="_47777B02-BDC1-48C5-BD31-59B94B624DCB">
+        <di:waypoint x="632" y="472" />
+        <di:waypoint x="412" y="372" />
+      </dmndi:DMNEdge>
+      <dmndi:DMNEdge id="_B52977F3-447B-40D6-B1FF-98BEBF96F5FB" dmnElementRef="_CD907A73-7035-4207-B575-99F4511847C2" sourceElement="_C3B9B775-5182-4BA1-A028-1456647DF9A6" targetElement="_47777B02-BDC1-48C5-BD31-59B94B624DCB">
+        <di:waypoint x="412" y="472" />
+        <di:waypoint x="412" y="372" />
+      </dmndi:DMNEdge>
+      <dmndi:DMNEdge id="_1381FDF0-2EB5-4721-AA9C-4ECB40DEB7C0" dmnElementRef="_E57D5289-0077-4646-8EAA-15F2C9E03D02" sourceElement="_F394B2F1-06CB-483A-9E3B-5AE5009BF5F9" targetElement="_84763C5B-188A-42D7-9CF8-73E37FB71780">
+        <di:waypoint x="852" y="472" />
+        <di:waypoint x="852" y="372" />
+      </dmndi:DMNEdge>
+      <dmndi:DMNEdge id="_3F446292-90C9-4628-864D-5A9CB9D29DDC" dmnElementRef="_4E71CA4A-1B17-4039-B6E0-5EF1EA6AB254" sourceElement="_DCA44408-94F3-408F-8372-72215DF24EE3" targetElement="_84763C5B-188A-42D7-9CF8-73E37FB71780">
+        <di:waypoint x="1072" y="472" />
+        <di:waypoint x="852" y="372" />
+      </dmndi:DMNEdge>
+      <dmndi:DMNEdge id="_214056F6-B8D0-4B4C-B354-01B660DBAFE4" dmnElementRef="_45BAD121-50BD-4308-BB06-62618390A7B6" sourceElement="_552C8454-1B21-4437-8BAC-761FE45870E2" targetElement="_C98575A6-63EC-4569-A5A7-E446961895D7">
+        <di:waypoint x="192" y="472" />
+        <di:waypoint x="412" y="192" />
+      </dmndi:DMNEdge>
+      <dmndi:DMNEdge id="_AF660A9C-6FC9-469C-B199-17F64C343F98" dmnElementRef="_0BF3FCB9-A4C0-4B3A-8268-F51C24A4DC7F" sourceElement="_47777B02-BDC1-48C5-BD31-59B94B624DCB" targetElement="_C98575A6-63EC-4569-A5A7-E446961895D7">
+        <di:waypoint x="412" y="292" />
+        <di:waypoint x="412" y="192" />
+      </dmndi:DMNEdge>
+      <dmndi:DMNEdge id="_3B7FE28D-AE50-45B2-8B4F-4C8F2F9BED0A" dmnElementRef="_7509B0E5-48CB-45D7-9902-F8A1A83D8360" sourceElement="_84763C5B-188A-42D7-9CF8-73E37FB71780" targetElement="_C98575A6-63EC-4569-A5A7-E446961895D7">
+        <di:waypoint x="852" y="292" />
+        <di:waypoint x="412" y="192" />
+      </dmndi:DMNEdge>
+    </dmndi:DMNDiagram>
+  </dmndi:DMNDI>
+</definitions>
